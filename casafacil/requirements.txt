@@ -1,0 +1,9 @@
+streamlit
+chromadb
+google-genai
+fastapi
+uvicorn
+python-dotenv
+pandas
+plotly
+numpy

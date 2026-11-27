@@ -1,0 +1,17 @@
+{"name":"CasaFácil - Ingestão de novos problemas",
+ "nodes":[
+  {"parameters":{"httpMethod":"POST","path":"novo-problema","responseMode":"lastNode"},
+   "name":"Webhook","type":"n8n-nodes-base.webhook","typeVersion":2,"position":[200,300]},
+  {"parameters":{"values":{"string":[
+     {"name":"titulo","value":"={{$json.body.titulo}}"},
+     {"name":"aparelho","value":"={{$json.body.aparelho}}"},
+     {"name":"sintoma","value":"={{$json.body.sintoma}}"},
+     {"name":"causa","value":"={{$json.body.causa || ''}}"},
+     {"name":"solucao","value":"={{$json.body.solucao || ''}}"}]}},
+   "name":"Normalizar campos","type":"n8n-nodes-base.set","typeVersion":1,"position":[420,300]},
+  {"parameters":{"method":"POST","url":"http://host.docker.internal:8000/problemas",
+     "sendBody":true,"specifyBody":"json","jsonBody":"={{ JSON.stringify($json) }}"},
+   "name":"Indexar no banco vetorial","type":"n8n-nodes-base.httpRequest","typeVersion":4,"position":[640,300]}],
+ "connections":{
+  "Webhook":{"main":[[{"node":"Normalizar campos","type":"main","index":0}]]},
+  "Normalizar campos":{"main":[[{"node":"Indexar no banco vetorial","type":"main","index":0}]]}}}

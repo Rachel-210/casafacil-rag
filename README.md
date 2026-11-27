@@ -18,6 +18,23 @@ quando é seguro resolver sozinho e quando chamar um profissional.
 - **Mapa vetorial**: incorporado ao dashboard (Visão geral), mostrando onde a consulta cai.
 - **Base de problemas**: tabela com filtros e cadastro (gera embedding na hora). **Como funciona** e **Status da IA** completam o menu.
 
+## 📸 Capturas de Tela da Versão Final com Banco Poliglota
+
+* **Tela Visão geral:**  
+<div align="center">
+  <img src="imagens/visao-geral.png" width="900">
+</div>
+
+* **Tela Perguntar:**  
+<div align="center">
+  <img src="imagens/perguntar.png" width="900">
+</div>
+
+* **Tela Base de problemas:**
+<div align="center">
+  <img src="imagens/base-problemas.png" width="900">
+</div>
+
 ## Tecnologias
 Python · ChromaDB · Gemini (embeddings + LLM) · Streamlit · Plotly · Pandas · FastAPI · n8n (bônus)
 

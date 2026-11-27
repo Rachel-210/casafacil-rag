@@ -18,7 +18,7 @@ quando é seguro resolver sozinho e quando chamar um profissional.
 - **Mapa vetorial**: incorporado ao dashboard (Visão geral), mostrando onde a consulta cai.
 - **Base de problemas**: tabela com filtros e cadastro (gera embedding na hora). **Como funciona** e **Status da IA** completam o menu.
 
-## 📸 Capturas de Tela da Versão Final com Banco Poliglota
+## 📸 Capturas de Tela
 
 * **Tela Visão geral:**  
 <div align="center">

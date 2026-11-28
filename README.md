@@ -18,6 +18,9 @@ quando é seguro resolver sozinho e quando chamar um profissional.
 - **Mapa vetorial**: incorporado ao dashboard (Visão geral), mostrando onde a consulta cai.
 - **Base de problemas**: tabela com filtros e cadastro (gera embedding na hora). **Como funciona** e **Status da IA** completam o menu.
 
+## 📹 Vídeo de Apresentação
+* **Link da Apresentação:** https://canva.link/gerrcn6xtoi2qtg
+
 ## 📸 Capturas de Tela
 
 * **Tela Visão geral:**  
@@ -45,8 +48,6 @@ pip install -r requirements.txt
 copy .env.example .env      # coloque sua GEMINI_API_KEY (aistudio.google.com)
 streamlit run app.py
 ```
-Na primeira execução, clique em **Carregar problemas de exemplo**.
-Se o modelo de texto der erro 404, defina `LLM_MODEL=<nome>` no `.env`.
 
 ## n8n (bônus)
 1. `uvicorn api:app --port 8000`
